@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert Money</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <img class="logo-img" src="./assets/logo_convert_money-removebg-preview.png" alt="logo-convert-money">
+
+    <main>
+
+
+        <label>
+            Converter <b>de</b>
+
+            <select class="primeiro-select-moeda">
+
+                <option value="real">R$ Real</option>
+                <option value="dolar">US$ Dolar americano</option>
+                <option value="euro">€ Euro</option>
+
+            </select>
+
+        </label>
+
+        <label>
+            Converter <b>para</b>
+
+            <select class="select-moeda">
+
+                <option value="dolar">US$ Dolar americano</option>
+                <option value="euro">€ Euro</option>
+                <option value="real">R$ Real</option>
+
+            </select>
+
+        </label>
+
+        <label>
+            Valor
+            <input class="input-value" placeholder="Digite o valor .. ">
+        </label>
+
+        <button class="btn">Converter</button>
+
+        <section>
+            <div class="box">
+                <img  class="img-moeda"  src="./assets/real.png" alt="logo-moeda-real">
+                <p class="paragrafo-box"  id="currency">Real</p>
+                <p class="valor-convertido">R$ 0,00</p>
+
+            </div>
+
+            <img class="arrow" src="./assets/seta.png" alt="seta">
+
+            <div class="box">
+                <img  class="moeda-img"    src="./assets/dolar.png" alt="logo-moeda-dolar">
+                <p class="paragrafo-box" id="moeda">Dólar americano</p>
+                <p class="paragrafo-valor">US$ 0,00</p>
+
+            </div>
+
+        </section>
+
+    </main>
+    
+</body>
+<script src="./scripts.js"></script>
+
+</html>
